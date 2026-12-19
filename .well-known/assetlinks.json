@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ruffdogs.gorelab",
+      "sha256_cert_fingerprints": ["0F:63:67:F4:A8:84:F6:2E:36:66:CE:FE:BB:F5:84:52:5A:3D:9D:CC:DB:92:19:5D:A1:12:E9:04:3E:47:AD:51"]
+    }
+  }
+]
